@@ -31,4 +31,4 @@
 
     4. Only select the option with C++ in the upper left area and install.
 
-    5. After the installation was completed, run the third command again.
+    5. After the installation is completed, run the third command(`python -m pip install -r requirements.txt`) again.
