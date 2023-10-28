@@ -25,10 +25,8 @@
 
     2. Run the downloaded exe file.
 
-    3. Click to **Modify** button.
+    3. Only select the option with C++ in the upper left area and install.
 
-        ![Modify button](https://github.com/coskundeniz/ad_clicker/blob/main/assets/modify_button.png)
+        ![Build tools installation](https://github.com/coskundeniz/ad_clicker/blob/main/assets/ms_build_tools.png)
 
-    4. Only select the option with C++ in the upper left area and install.
-
-    5. After the installation is completed, run the third command(`python -m pip install -r requirements.txt`) again.
+    4. After the installation is completed, run the third command(`python -m pip install -r requirements.txt`) again.
