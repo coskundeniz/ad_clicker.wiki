@@ -2,7 +2,7 @@
 
 Install `docker` from [here](https://docs.docker.com/get-docker/).
 
-* If you get permission error while running `docker` command, try the solutions in the links below.
+* If you get a permission error while running `docker` command, try the solutions in the links below.
     * https://linuxhandbook.com/docker-permission-denied/
     * https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket
 
@@ -26,14 +26,14 @@ Run the following commands in the project directory.
         -rw-r--r--    1 root     root           216 Apr  1 09:25 queries.txt
         ```
 
-* If you want to create a tar file and use in on other systems by loading it, run the following command
+* If you want to create a tar file and use on other systems by loading it, run the following command
     * `docker save ad_clicker_docker:latest | gzip > ad_clicker_docker.tar.gz`
 
     * Loading the tar image on another system
         * `docker load -i ad_clicker_docker.tar.gz`
         * `docker volume create ad_clicker_files`
 
-    * Copy queries and proxies files to image volume like explained in the previous step
+    * Copy queries and proxies files to image volume explained in the previous step
 
 ## How to run Docker image
 
