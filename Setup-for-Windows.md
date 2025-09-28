@@ -11,6 +11,20 @@
     2. `.\env\Scripts\activate`
     3. `python -m pip install -r requirements.txt`
 
+* If you are using PowerShell and get an error like below while running the second command,
+
+> `  .\env\Scripts\activate : File C:\Users\Coşkun`
+> `  Deniz\Desktop\google-ad-clicker-premium-2.17.11\env\Scripts\Activate.ps1 cannot be loaded`
+> `  because running scripts is disabled on this system. For more information, see`
+> `  about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.`
+> `  At line:1 char:1`
+> `  + .\env\Scripts\activate`
+> `  + ~~~~~~~~~~~~~~~~~~~~~~`
+> `      + CategoryInfo          : SecurityError: (:) [], PSSecurityException`
+> `      + FullyQualifiedErrorId : UnauthorizedAccess`
+
+* run `Set-ExecutionPolicy -ExecutionPolicy Unrestricted -Scope CurrentUser` command and continue from the second command again.
+
 <br>
 
 * If `python` command gives error on Windows, try with `py`.
